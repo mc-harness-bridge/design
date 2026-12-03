@@ -32,7 +32,7 @@
 3. 实体与方块实体顺序导出、重建，并在首次 tick 前验证顺序。
 4. 全部加载状态覆盖与性能测试。
 
-[验证结果与性能评估](snapshot-validation.md)
+[最新实验结果](snapshot-results.md)；[第一轮静态验证](snapshot-validation.md)
 
 ## 阶段化重建
 [阶段目标](snapshot-roadmap.md)：本版实体顺序，Future Block event，再后续随机化事件重建。

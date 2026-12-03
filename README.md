@@ -23,3 +23,5 @@
 快照讨论已启动：[需求与边界](mod/snapshots.md)、[26.2 验证与性能评估](mod/snapshot-validation.md)。
 
 [实验分支与固定证据提交](evidence-index.md)；实验代码不再保存在design。
+
+[模块化实施起点与障碍评估](implementation-readiness.md)。

@@ -17,6 +17,6 @@
 - 运动活塞存在瞬时状态保存损失，必须输出可定位的缺失/不一致标记，不承诺精确续算。
 - 使用说明及工具 skill 须建议在机器停机、瞬态运动结束后 @agent。
 - 本版不保证随机刻、随机事件的副本一致性；支持 ROI 副本，不承诺与原世界后续作物成长、附魔等逐 tick 一致。
-- [完整快照需求](mod/snapshots.md)；[当前验证结果](mod/snapshot-validation.md)。
+- [完整快照需求](mod/snapshots.md)；[当前实验结果](mod/snapshot-results.md)。
 
 阶段目标见 [重建路线图](mod/snapshot-roadmap.md)：本版实体顺序；未来Block event；再后续随机化事件。

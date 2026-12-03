@@ -37,7 +37,7 @@
 探路baseline-8先后修正模拟连接协议/flush空通道问题；最终探路版本默认客户端视距2，故全部不作为正式A/B。失败世界保留在failed-setup-world*。正式组使用同一个最终实验JAR。
 
 ## 原始证据
-本地工作区 work/snapshot-lab/src/lab/Lab.java、run-matrix.ps1、各runs下server.properties、lab-results.txt、console.txt、logs/latest.log和world。实验源码、脚本与精简结果保存在mod实验分支，design仅保存方案、结论与固定提交引用；不将JDK/依赖/测试存档纳入Git。
+正式归档源码与精简结果以 [证据索引](../evidence-index.md) 的mod固定提交为准。本地work/snapshot-lab/src/lab/Lab.java已是恢复变体，不能当成所有基准组的源码；各runs下仍保留原始配置、日志和世界。实验源码、脚本与精简结果保存在mod实验分支，design仅保存方案、结论与固定提交引用；不将JDK/依赖/测试存档纳入Git。
 
 ## 自动保存控制与正式组
 探路baseline-8-final/capture-8在约6000tick原生自动保存后才计时，可能低估完整保存开销，排除出正式比较。正式四组为baseline-8-controlled、capture-8-controlled、baseline-32、capture-32；SERVER_STARTED将ticksUntilAutosave设为12000，避免五分钟计时保存前刚发生周期自动保存。仍使用普通区块保存逻辑，不能声称禁用了所有背景区块写入。
