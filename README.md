@@ -33,3 +33,7 @@
 [最新范围决定](decisions-2026-12-06.md)；[四项实验进展](bridge-core-progress.md)；[实验协议v1](protocol/v1.md)。
 
 [补缺第二轮结果](bridge-core-round2.md)。
+
+[项目哲学与能力边界](philosophy.md)。
+
+[第一版模块化交付与验证](implementation-delivery.md)。
