@@ -61,3 +61,5 @@ Windows，JDK25，Fabric Loader0.20.1/API0.161.0+26.2；隔离源实例127.0.0.1
 当前均本地提交，未推送/合并。游戏内include/exclude过滤在最后一版有独立测试，带配置的实际聊天过滤未再现场重复；前述签名Webhook实测为未限制默认列表。
 
 后续已完成真实单人集成服和WSL Linux原生验证，以及真实客户端+第二协议客户端多人补测，见 [平台验证](platform-validation.md)。此前未验证状态保留为交付当时记录。
+
+后续真实Hermes推理已从Lark群消息完成全链路，并由CLI读回和独立核验快照文件，见 [Lark闭环](lark-e2e-validation.md)。
