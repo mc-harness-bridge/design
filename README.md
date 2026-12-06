@@ -37,3 +37,5 @@
 [项目哲学与能力边界](philosophy.md)。
 
 [第一版模块化交付与验证](implementation-delivery.md)。
+
+[单人、多人和WSL原生验证](platform-validation.md)。
