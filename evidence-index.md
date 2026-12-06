@@ -15,3 +15,9 @@
 迁移时新增参数化build.ps1和fabric.mod.json，两种Mod变体及活塞测试成功编译，常规/补充状态各6例重新运行通过；没有重新运行五分钟AFK基准，也不替换原始基准数字。
 
 原始生成世界、完整日志、JDK/JAR等仍在本机工作区work/；results里的测试配置已清空自动生成管理密钥，测量字段和结果保留。详细不确定性见结果文档。
+
+## 2026-12-06 四项实验
+- Mod固定提交：[195a9f5f3a7383d678086fe2555bf40c3093f3ba](https://github.com/mc-harness-bridge/mod/tree/195a9f5f3a7383d678086fe2555bf40c3093f3ba/experiments/bridge-core)。
+- Go固定提交：[6e7abe76c99c8e96201172ac121f4066abc331b3](https://github.com/mc-harness-bridge/cli/tree/6e7abe76c99c8e96201172ac121f4066abc331b3/experiments/bridge-core)。
+- [进展与局限](bridge-core-progress.md)、[最小协议](protocol/v1.md)、[范围修订](decisions-2026-12-06.md)。
+- 两仓使用experiment/bridge-core分支；仍仅本地提交，GitHub固定链接推送后生效。

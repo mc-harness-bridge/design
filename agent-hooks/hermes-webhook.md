@@ -21,3 +21,5 @@ https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/m
 - 明确 @agent 捕获时机：机器停机、活塞运动和瞬态更新结束后最佳。
 - 快照含运动活塞时，Agent 应读取并解释缺失/不一致标记。
 - 不将 ROI 副本的随机刻、随机事件结果当作原世界后续结果的精确预测。
+
+2026-12-06按用户要求以官方文档核对为当前小模块工作。已确认HTTP POST路由、generic签名、prompt模板、terminal工具配置；没有内置Minecraft投递目标，因此通过CLI回报。文档依据：https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/messaging/webhooks.md 。真实往返不作为当前四项实验前置条件。

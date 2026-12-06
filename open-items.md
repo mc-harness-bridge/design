@@ -3,7 +3,7 @@
 更新：2026-12-02。需求决定与实现建议分别标注；尚未完成集成验证。
 
 ## 尚待细化与排期
-- 快照讨论已启动，见 [需求](mod/snapshots.md) 和 [验证](mod/snapshot-validation.md)。完整 schema、区块状态映射、ROI 边界、TTL 与性能阈值尚待细化。
+- 快照讨论已启动，见 [需求](mod/snapshots.md) 和 [验证](mod/snapshot-validation.md)。首次磁盘全部已生成世界、同入口矩形输出已确定。schema有实验v1；加载状态/ROI包装/TTL待细化，性能暂不验收。
 - 镜像运行具体交付阶段与验证标准：尚未确定，不自行推迟或提前。
 
 ## 技术验证
@@ -24,3 +24,5 @@
 - 首批系统/架构支持矩阵及安装脚本。
 
 实施建议、依赖与障碍见 [模块化评估](implementation-readiness.md)。
+
+2026-12-06范围更新以 [最新决定](decisions-2026-12-06.md) 为准；本轮进展见 [四项验证](bridge-core-progress.md)。

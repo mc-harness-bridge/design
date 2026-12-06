@@ -25,3 +25,5 @@
 [实验分支与固定证据提交](evidence-index.md)；实验代码不再保存在design。
 
 [模块化实施起点与障碍评估](implementation-readiness.md)。
+
+[最新范围决定](decisions-2026-12-06.md)；[四项实验进展](bridge-core-progress.md)；[实验协议v1](protocol/v1.md)。

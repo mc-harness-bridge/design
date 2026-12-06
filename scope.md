@@ -20,3 +20,5 @@
 - [完整快照需求](mod/snapshots.md)；[当前实验结果](mod/snapshot-results.md)。
 
 阶段目标见 [重建路线图](mod/snapshot-roadmap.md)：本版实体顺序；未来Block event；再后续随机化事件。
+
+2026-12-06范围更新以 [最新决定](decisions-2026-12-06.md) 为准；本轮进展见 [四项验证](bridge-core-progress.md)。
