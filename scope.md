@@ -22,3 +22,5 @@
 阶段目标见 [重建路线图](mod/snapshot-roadmap.md)：本版实体顺序；未来Block event；再后续随机化事件。
 
 2026-12-06范围更新以 [最新决定](decisions-2026-12-06.md) 为准；本轮进展见 [四项验证](bridge-core-progress.md)。
+
+当前执行依据：[需求核对与实施清单](requirements-checklist.md)。先实现已确定功能；发现具体卡点说明当前方式并讨论，不增加未授权的通用兼容、性能或Future要求。
