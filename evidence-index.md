@@ -21,3 +21,8 @@
 - Go固定提交：[6e7abe76c99c8e96201172ac121f4066abc331b3](https://github.com/mc-harness-bridge/cli/tree/6e7abe76c99c8e96201172ac121f4066abc331b3/experiments/bridge-core)。
 - [进展与局限](bridge-core-progress.md)、[最小协议](protocol/v1.md)、[范围修订](decisions-2026-12-06.md)。
 - 两仓使用experiment/bridge-core分支；仍仅本地提交，GitHub固定链接推送后生效。
+
+## 2026-12-06 补缺第二轮
+- [Mod代码和结果](https://github.com/mc-harness-bridge/mod/tree/94726fb26c2a849a07b2d6087e796a10c3bc333f/experiments/bridge-core)：94726fb26c2a849a07b2d6087e796a10c3bc333f。
+- [Go实际协议客户端](https://github.com/mc-harness-bridge/cli/tree/d827bab59a61ca75ca11f8534783bc1dd854d6c1/experiments/bridge-core)：d827bab59a61ca75ca11f8534783bc1dd854d6c1。
+- [验证报告](bridge-core-round2.md)。只本地提交，推送后远端固定链接生效。
