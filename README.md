@@ -41,3 +41,5 @@
 [单人、多人和WSL原生验证](platform-validation.md)。
 
 [真实Lark聊天端到端验证](lark-e2e-validation.md)。
+
+[截至2026-12-07的需求对照状态](status-2026-12-07.md)。
